@@ -1,0 +1,17 @@
+openAI
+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
+![[Northstar (1).pem]]
+
+USDA_API_KEY=X1PrnZAFjCBkvEaV4wnPis11IihNvnzHrpHf002i
+
+HUNYUAN_API_KEY=sk-MTl6ZnEWDuOyzPZmIX3TYHGPiB0x2vLFjpAlQbNvfxa8AiBl
+HUNYUAN_MODEL=hunyuan-vision
+
+#ubuntu
+ssh -i ~/Downloads/plateforge.pem [ubuntu@106.53.42.148](mailto:ubuntu@106.53.42.148)
+
+#kimi sk-MTl6ZnEWDuOyzPZmIX3TYHGPiB0x2vLFjpAlQbNvfxa8AiBl
+
+#github 
+maggieewu-studio: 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
+northstar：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
